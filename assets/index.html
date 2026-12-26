@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f9faf5">
+  <meta name="referrer" content="no-referrer">
+  <title>逐帧 · 事件追踪</title>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./data.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body id="top">
+<svg width="0" height="0" class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <symbol id="i-mark" viewBox="0 0 35 30" stroke="none" fill="currentColor">
+      <path d="M0 2h8l8 13-8 13H0l8-13Z" fill="#9ad4c3"/>
+      <path d="M10 2h8l8 13-8 13h-8l8-13Z" fill="#44ad91"/>
+      <path d="M20 2h7l8 13-8 13h-7l8-13Z" fill="#007562"/>
+    </symbol>
+    <symbol id="i-share"><circle cx="5" cy="12" r="3"/><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8 10.5l7-4M8 13.5l7 4"/></symbol>
+    <symbol id="i-play"><path d="M6 4v16l14-8Z" fill="currentColor"/></symbol>
+    <symbol id="i-film"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M2 10h20M6 4l4 6M13 4l4 6"/></symbol>
+    <symbol id="i-zoom"><circle cx="10" cy="10" r="7.4"/><path d="M15.5 15.5 22 22M10 7v6M7 10h6"/></symbol>
+    <symbol id="i-arrow"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="i-down"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></symbol>
+    <symbol id="i-sort"><path d="M7 4v16m-4-4 4 4 4-4M17 20V4m-4 4 4-4 4 4"/></symbol>
+    <symbol id="i-resync"><path d="M3 10a9 9 0 0 1 15-5l3 4M21 3v6h-6M21 14a9 9 0 0 1-15 5l-3-4M3 21v-6h6"/></symbol>
+    <symbol id="i-plus"><path d="M3 12h18M12 3v18"/></symbol>
+    <symbol id="i-close"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-back"><path d="M15 5l-7 7 7 7"/></symbol>
+    <symbol id="i-next"><path d="M9 5l7 7-7 7"/></symbol>
+  </defs>
+</svg>
+<noscript>此专题需启用 JavaScript。也可直接打开 <a href="./screenshots.zip">截图包</a>。</noscript>
+<div id="site" aria-busy="true"></div>
+<dialog aria-labelledby="dialog-title">
+  <div class="inside">
+    <div class="dialogbar"><h3 id="dialog-title" aria-live="polite"></h3><button id="close" aria-label="关闭" autofocus><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-close"/></svg></button></div>
+    <div id="dialog-content"></div>
+  </div>
+</dialog>
+</body>
+</html>

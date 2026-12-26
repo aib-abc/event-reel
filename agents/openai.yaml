@@ -1,0 +1,4 @@
+interface:
+  display_name: "逐帧 · 事件追踪与动效视频"
+  short_description: "按指定的 X、B 站或双平台原帖制作截图时间线、事件短片和功能演示"
+  default_prompt: "用 $event-reel 追踪这起事件，按我指定的 X、B 站或两个平台采集真实原帖截图，制作可分享的浅色时间线、无旁白事件片与功能演示。"
